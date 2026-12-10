@@ -29,7 +29,7 @@
 
 ## デプロイ
 
-Vercel が `ykxlly/Gemini-Gakusai` の `main` と連携済み。`main` に push すると本番（gemini-gakusai.vercel.app）へ自動デプロイされます。必要な環境変数は `GEMINI_API_KEY`（必須）と `GROQ_API_KEY`（フォールバック・任意）のみ。
+Vercel が `ykxlly/gakusai-omikuji` の `main` と連携済み。`main` に push すると本番（gemini-gakusai.vercel.app）へ自動デプロイされます。必要な環境変数は `GEMINI_API_KEY`（必須）と `GROQ_API_KEY`（フォールバック・任意）のみ。
 
 ## 実装メモ
 
